@@ -60,11 +60,11 @@ const Contact = () => {
             Ready to join the collective? Have a project in mind? Let us create something extraordinary together.
           </p>
           <div className="mb-14">
-            <a href="mailto:DarkWoodsMediaGroup@gmail.com"
+            <a href="mailto:Info@darkwoods.media"
               className="inline-flex items-center gap-3 bg-gradient-to-r from-red-900 to-red-800 hover:from-red-800 hover:to-red-700 text-white px-8 py-4 text-lg font-bold transition-all duration-300 border border-red-700 group"
             >
               <Mail className="w-5 h-5" />
-              DarkWoodsMediaGroup@gmail.com
+              Info@darkwoods.media
             </a>
           </div>
           <div>
