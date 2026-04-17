@@ -49,7 +49,7 @@ const Navigation = () => {
       >
         <div className="max-w-7xl mx-auto px-4 md:px-8 h-16 flex items-center justify-between">
           <a href="#" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }} className="flex items-center gap-3">
-            <img src="/images/logo-darkwoods.png" alt="DarkWoods Media Group" className="h-10 w-auto object-contain" />
+            <img src="/images/logo-darkwoods.png" alt="DarkWoods Media Group" className="h-16 w-auto object-contain" />
           </a>
           <nav className="hidden md:flex items-center gap-8">
             {navLinks.map((link) => (

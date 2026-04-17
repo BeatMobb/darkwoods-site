@@ -47,24 +47,6 @@ const Footer = () => {
   return (
     <footer className="pt-12 pb-8 px-4 bg-neutral-950 border-t border-neutral-900">
       <div className="max-w-6xl mx-auto">
-        <div className="flex flex-wrap items-center justify-center gap-5 mb-10">
-          {socialLinks.map((social, index) => {
-            const Icon = social.icon;
-            return (
-              <a key={index} href={social.href} target="_blank" rel="noopener noreferrer"
-                aria-label={social.name}
-                className={"group flex flex-col items-center gap-1.5 text-neutral-500 transition-colors duration-300 " + social.color}
-              >
-                <div className="w-10 h-10 rounded-full bg-neutral-900 border border-neutral-800 flex items-center justify-center transition-all duration-300">
-                  <Icon className="w-4 h-4" />
-                </div>
-                <span className="text-xs opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  {social.name}
-                </span>
-              </a>
-            );
-          })}
-        </div>
         <div className="h-px w-full bg-gradient-to-r from-transparent via-neutral-800 to-transparent mb-8" />
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
           <div className="text-center md:text-left">
