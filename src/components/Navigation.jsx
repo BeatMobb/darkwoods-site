@@ -47,9 +47,20 @@ const Navigation = () => {
         transition={{ duration: 0.7 }}
         className={scrolled ? 'fixed top-0 left-0 right-0 z-50 bg-black/90 backdrop-blur-md border-b border-neutral-800/60' : 'fixed top-0 left-0 right-0 z-50 bg-transparent'}
       >
-        <div className="max-w-7xl mx-auto px-4 md:px-8 h-16 flex items-center justify-between">
-          <a href="#" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }} className="flex items-center gap-3">
-            <img src="/images/logo-darkwoods.png" alt="DarkWoods Media Group" className="h-16 w-auto object-contain" />
+        <div className={`max-w-7xl mx-auto px-4 md:px-8 flex items-center justify-between transition-[height] duration-300 ${scrolled ? 'h-16 md:h-20' : 'h-20 md:h-24'}`}>
+          <a href="#" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: 'smooth' }); }} className="flex items-center gap-3" aria-label="DarkWoods Media Group — home">
+            {/* Text brand mark at small sizes (logo detail gets lost) */}
+            <span
+              className="md:hidden brand-mark text-2xl"
+            >
+              DarkWoods
+            </span>
+            {/* Full logo at md and up */}
+            <img
+              src="/images/logo-darkwoods.png"
+              alt="DarkWoods Media Group"
+              className={`hidden md:block w-auto object-contain transition-[height] duration-300 ${scrolled ? 'h-12' : 'h-16'}`}
+            />
           </a>
           <nav className="hidden md:flex items-center gap-8">
             {navLinks.map((link) => (

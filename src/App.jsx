@@ -13,9 +13,9 @@ function App() {
     <div className="min-h-screen bg-black text-white">
       <Navigation />
       <Hero />
-      <About />
       <Artists />
       <Media />
+      <About />
       <Contact />
       <Footer />
     </div>

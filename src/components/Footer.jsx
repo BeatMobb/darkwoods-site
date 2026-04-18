@@ -49,8 +49,14 @@ const Footer = () => {
       <div className="max-w-6xl mx-auto">
         <div className="h-px w-full bg-gradient-to-r from-transparent via-neutral-800 to-transparent mb-8" />
         <div className="flex flex-col md:flex-row items-center justify-between gap-4">
-          <div className="text-center md:text-left">
-            <img src="/images/logo-darkwoods.png" alt="DarkWoods Media Group" className="h-12 w-auto object-contain mb-1" />
+          <div className="flex flex-col items-center md:items-start text-center md:text-left">
+            {/* Text mark below md, full logo at md+ */}
+            <span className="md:hidden brand-mark text-2xl mb-1">DarkWoods</span>
+            <img
+              src="/images/logo-darkwoods.png"
+              alt="DarkWoods Media Group"
+              className="hidden md:block h-14 w-auto object-contain mb-1"
+            />
             <p className="text-neutral-500 text-xs mt-1">Independent Label & Creative Collective</p>
           </div>
           <div className="text-center md:text-right">

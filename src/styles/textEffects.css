@@ -1,6 +1,15 @@
+/* DarkWoods typography — distinctive display font system */
+/* Bebas Neue, Unbounded, Inter loaded via Google Fonts in index.html */
+
+:root {
+  --font-display: 'Unbounded', 'Bebas Neue', 'Impact', sans-serif;
+  --font-condensed: 'Bebas Neue', 'Impact', sans-serif;
+  --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
 .hero-text-effect {
   font-family: 'Bebas Neue', 'Impact', sans-serif;
-  font-weight: 900;
+  font-weight: 400;
   text-transform: uppercase;
   letter-spacing: 0.08em;
   transform: perspective(800px) rotateX(5deg);
@@ -31,11 +40,11 @@
 }
 
 .section-heading-effect {
-  font-family: 'Bebas Neue', 'Impact', sans-serif;
+  font-family: 'Unbounded', 'Bebas Neue', 'Impact', sans-serif;
   font-weight: 900;
   text-transform: uppercase;
-  letter-spacing: 0.06em;
-  transform: perspective(600px) rotateX(5deg);
+  letter-spacing: 0.02em;
+  transform: perspective(600px) rotateX(4deg);
   background: linear-gradient(
     to bottom,
     #ffffff 0%,
@@ -48,4 +57,16 @@
   background-clip: text;
   -webkit-text-fill-color: transparent;
   filter: drop-shadow(0 2px 5px rgba(0,0,0,0.5)) drop-shadow(0 0 10px rgba(220,38,38,0.3));
+}
+
+.brand-mark {
+  font-family: 'Unbounded', 'Bebas Neue', 'Impact', sans-serif;
+  font-weight: 900;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  background: linear-gradient(to bottom, #fffacd 0%, #daa520 55%, #8b4500 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 1px 3px rgba(0,0,0,0.6));
 }

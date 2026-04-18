@@ -1,6 +1,5 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Play } from 'lucide-react';
 import { useInView } from '../hooks/useInView';
 
 const mediaData = [
@@ -41,11 +40,18 @@ const Media = () => {
                   alt={`${media.title} thumbnail`}
                   src="https://images.unsplash.com/photo-1686061594212-8904e38bc1f2"
                 />
-                <div className="absolute inset-0 bg-black/40 group-hover:bg-black/20 transition-all duration-500" />
+                <div className="absolute inset-0 bg-black/50 group-hover:bg-black/30 transition-all duration-500" />
                 <div className="absolute inset-0 flex items-center justify-center">
-                  <div className="w-16 h-16 rounded-full bg-red-900/80 backdrop-blur-sm flex items-center justify-center group-hover:bg-red-800 transition-all duration-300"
-                    style={{ boxShadow: '0 0 30px rgba(220,38,38,0.6)' }}>
-                    <Play className="w-8 h-8 text-white ml-1" fill="white" />
+                  <div
+                    className="px-5 py-2.5 border border-amber-500/60 bg-black/60 backdrop-blur-sm"
+                    style={{ boxShadow: '0 0 30px rgba(220,38,38,0.35)' }}
+                  >
+                    <span
+                      className="text-amber-400 text-xs md:text-sm font-bold uppercase tracking-[0.35em]"
+                      style={{ fontFamily: "'Unbounded', 'Bebas Neue', sans-serif" }}
+                    >
+                      In Production
+                    </span>
                   </div>
                 </div>
               </div>
