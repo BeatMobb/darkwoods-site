@@ -81,27 +81,28 @@ const Hero = () => {
           style={{ boxShadow: '0 0 20px rgba(255,215,0,0.6)' }}
         />
 
-        {/* Debut release CTA — DJ Woods "Tomorrow's Another Day" */}
+        {/* Debut release embed — DJ Woods "Tomorrow's Another Day" */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.8, delay: 1.0, ease: 'easeOut' }}
-          className="mt-12 flex flex-col items-center gap-4"
+          className="mt-12 flex flex-col items-center gap-4 w-full"
         >
           <p className="text-xs md:text-sm uppercase tracking-[0.35em] text-amber-600/90">
             New Release — DJ Woods &middot; Tomorrow&rsquo;s Another Day
           </p>
-          <a
-            href="https://too.fm/bx34ljj"
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label="Stream DJ Woods — Tomorrow's Another Day"
-            className="group inline-flex items-center gap-3 px-8 md:px-10 py-4 bg-gradient-to-r from-red-900 via-red-800 to-amber-800 hover:from-red-800 hover:via-red-700 hover:to-amber-700 text-white border border-amber-600/40 font-bold tracking-[0.25em] uppercase text-sm md:text-base transition-all duration-300"
-            style={{ boxShadow: '0 0 30px rgba(220,38,38,0.45), 0 0 60px rgba(255,215,0,0.18)' }}
-          >
-            <Play className="w-5 h-5 fill-white group-hover:scale-110 transition-transform" />
-            Stream Now
-          </a>
+          <div className="w-full max-w-sm rounded-lg overflow-hidden border border-neutral-800"
+               style={{ boxShadow: '0 0 40px rgba(220,38,38,0.3), 0 0 80px rgba(0,0,0,0.8)' }}>
+            <iframe
+              src="https://too.fm/bx34ljj"
+              width="100%"
+              height="500"
+              frameBorder="0"
+              allow="autoplay"
+              title="DJ Woods - Tomorrow's Another Day - Pre-Save"
+              style={{ display: 'block', background: '#000' }}
+            />
+          </div>
         </motion.div>
       </motion.div>
     </section>
