@@ -100,7 +100,7 @@ const Hero = () => {
               frameBorder="0"
               allow="autoplay"
               title="DJ Woods - Tomorrow's Another Day - Pre-Save"
-              style={{ display: 'block', background: '#000' }}
+              style={{ display: 'block', background: '#000', marginTop: '-350px' }}
             />
           </div>
         </motion.div>
